@@ -1,0 +1,11 @@
+.btn{
+    padding: 8px 12px;
+    border-radius: 3px;
+    border: 10;
+    margin-top: 12px;
+
+}
+.btn-primary{
+    background-color: rgb(47, 37, 63);
+    color: rgb(180, 194, 187);
+}
